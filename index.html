@@ -1,0 +1,113 @@
+<!DOCTYPE html>http://127.0.0.1:3000/index.html
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For You ❤️</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Lato:wght@300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- PARTICLE CANVAS -->
+<canvas id="particleCanvas"></canvas>
+
+<!-- PASSWORD SCREEN -->
+<div id="login" class="section active">
+  <div class="card">
+    <div class="lock-icon">🔐</div>
+    <h1>A Message Just for You</h1>
+    <p>What is my full name?</p>
+    <div class="input-wrap">
+      <input type="password" id="password" placeholder="Your answer..." onkeydown="if(event.key==='Enter') checkPassword()">
+    </div>
+    <button onclick="checkPassword()">Open ❤️</button>
+    <p class="hint" id="errorMsg"></p>
+  </div>
+</div>
+
+<!-- MAIN -->
+<div id="main" class="section hidden">
+  <div class="center-content">
+    <p class="eyebrow">A little something</p>
+    <h1>Achilles ❤️</h1>
+    <p class="subtitle">There are some things I've been meaning to say…</p>
+    <button onclick="nextSection('messages')">I'm ready</button>
+  </div>
+</div>
+
+<!-- MESSAGES -->
+<div id="messages" class="section hidden">
+  <div class="message-wrapper">
+    <div id="messageBox">
+      <span id="messageText">Take your time reading each one.</span>
+    </div>
+    <div class="message-dots" id="dots"></div>
+    <button onclick="nextMessage()" id="nextBtn">Next →</button>
+  </div>
+</div>
+
+<!-- MOMENTS -->
+<div id="gallery" class="section hidden">
+  <div class="moments-container">
+    <h2>Our Moments ❤️</h2>
+    <p class="gallery-sub">Everything I've been meaning to say</p>
+    <div class="moments-scroll">
+
+      <div class="moment-card">
+        <span class="moment-tag">On us</span>
+        <p>Remember when I told you that I couldn't have told u that I liked u bcos I didn't want to lose in both ways? Well thay has changed cos now I'm ready to lose in a million ways as long as I win with you. When I am with you the energy i feel is different from any other person and it's like I'm beginning to get addicted. My smile is now dependent on ur smile and my happiness is now dependent on urs.</p>
+      </div>
+
+      <div class="moment-card">
+        <span class="moment-tag">Cocopops 🥣</span>
+        <p>Remember the time you were feeding me cocopops? The thing is I don't even rly like cocopops but I've never felt to happy eating before in my life. You always find a way of putting a smile on my face even at times that I'm brewing with anger.</p>
+      </div>
+
+      <div class="moment-card">
+        <span class="moment-tag">You know me</span>
+        <p>You are the only one I confide in. The only one that knows the real me. The only one dat can see wen I'm angry or truely happy. You are the best thing that had ever happened to me. You are the only one that can see me when i am losing steeze, the only one i can't lie to. Necheremmu I really really love you</p>
+      </div>
+
+      <div class="moment-card">
+        <span class="moment-tag">The ask 💬</span>
+        <p>I always said you are shy and call u shade but the truth is I'm actually shy. You just bring out the bravery in me. I told u I have nvr rly asked a girl to date and I didn't even think I was bold enough to. But looking at you just encouraged me to go on (actually my chest was banging wen I asked u). With you I know I'm on the right path and I have never for once regretted taking that path.</p>
+      </div>
+
+      <div class="moment-card">
+        <span class="moment-tag">Real talk</span>
+        <p>All things said I will still insult you (That one na normals). But I want you to known I really appreciate you and everything you do for me even tho I don't show it or say it enough. I'm still getting to know a different version of u.</p>
+      </div>
+
+      <div class="moment-card">
+        <span class="moment-tag">Little things 🌿</span>
+        <p>Everytime you pass and I smell u it just brings a smile to my face (u still smell sha) and I look downstairs during prep or meals and I see u looking back. It makes me feel soo happy. There was even that time I was taking water on the gallery and u were on the field for Monday assembly. I kept looking at you cos I knew u would look back and u did. No matter how angry or sad or frustrated I am looking at u, talking to you, or laughing with you always fixes it.</p>
+      </div>
+
+      <div class="moment-card">
+        <span class="moment-tag">Everything 💖</span>
+        <p>Tbh I don't think there is anything i will say that I've not said before. I love everything abt u. You make me happy, provide comfort wen I need it, you were secretive and now u open up and I appreciate, even you shyness. Apart from that I'm attracted to you from ur scent to ur body to ur smile to ur laughter to ur existence. It's like how I want to spend the whole day all my time in ur hands knowing u will nvr leave.</p>
+      </div>
+
+    </div>
+    <button onclick="nextSection('final')">One last thing →</button>
+  </div>
+</div>
+
+<!-- FINAL -->
+<div id="final" class="section hidden">
+  <div class="final-content">
+    <div class="final-lines">
+      <p class="final-line" style="animation-delay:0.3s">You are someone I truly value.</p>
+      <p class="final-line" style="animation-delay:0.9s">Not just for what you do —</p>
+      <p class="final-line italic" style="animation-delay:1.5s">but for who you are.</p>
+      <p class="final-line" style="animation-delay:2.1s">Thank you for being in my life. ❤️</p>
+      <p class="final-line" style="animation-delay:2.1s">And PLEASE COME FOR EXTENSION!!!!!</p>
+    </div>
+    <div class="signature" style="animation-delay:3s">— Habobo</div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
